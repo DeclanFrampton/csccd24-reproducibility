@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these reproducibility materials, please cite this repository and the associated manuscript when published."
+title: "A tight circular single-change covering design on 24 points with block size five – reproducibility materials"
+type: software
+authors:
+  - family-names: Messer
+    given-names: Declan
+    orcid: "https://orcid.org/0009-0009-9828-3494"
+repository-code: "https://github.com/DeclanFrampton/csccd24-reproducibility"
+date-released: 2026-12-24
+version: "1.0"
+abstract: "Verification code and certificates for a submitted, not-yet-peer-reviewed mathematical manuscript. Substantive research assistance was provided by ChatGPT Dots (Kernel)."
